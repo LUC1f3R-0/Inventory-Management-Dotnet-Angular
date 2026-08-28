@@ -1,1 +1,38 @@
-<p>home works!</p>
+<div class="home-container">
+  <section class="hero">
+    <h1>Welcome to My Angular App</h1>
+    <p>This is a simple home page for testing Angular components and navigation.</p>
+
+    <button routerLink="/about">Learn More</button>
+  </section>
+
+  <section class="features">
+    <div class="card">
+      <h2>Fast</h2>
+      <p>Angular makes it easy to build modern web applications.</p>
+    </div>
+
+    <div class="card">
+      <h2>Responsive</h2>
+      <p>Create pages that work on desktop, tablet, and mobile.</p>
+    </div>
+
+    <div class="card">
+      <h2>Easy to Test</h2>
+      <p>Use this section to test components, routing, and styling.</p>
+    </div>
+  </section>
+
+  <section class="test-section">
+    <h2>Test Area</h2>
+    <p>You can add your Angular components below.</p>
+
+    <button (click)="showMessage = !showMessage">
+      Show / Hide Message
+    </button>
+
+    @if (showMessage) {
+      <p>🎉 Angular is working!</p>
+    }
+  </section>
+</div>

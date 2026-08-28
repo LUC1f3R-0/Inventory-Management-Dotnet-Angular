@@ -8,6 +8,7 @@ import { environment } from '../../environments/environment';
   templateUrl: './home.html',
 })
 export class Home {
+  showMessage = false;
 }
 console.log(environment.apiUrl);
 console.log(environment);
